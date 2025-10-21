@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Dodge - Epic Arcade Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🚀 SPACE DODGE 🌌</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Score:</span>
+                    <span id="score" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">High Score:</span>
+                    <span id="highScore" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Lives:</span>
+                    <span id="lives" class="stat-value">❤️❤️❤️</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="gameCanvas"></canvas>
+            <div id="gameOverScreen" class="overlay hidden">
+                <div class="overlay-content">
+                    <h2>💥 GAME OVER 💥</h2>
+                    <p class="final-score">Final Score: <span id="finalScore">0</span></p>
+                    <button id="restartBtn" class="game-btn">Play Again</button>
+                </div>
+            </div>
+            <div id="startScreen" class="overlay">
+                <div class="overlay-content">
+                    <h2>🌟 WELCOME TO SPACE DODGE 🌟</h2>
+                    <div class="instructions">
+                        <p><strong>How to Play:</strong></p>
+                        <p>🎮 Use Arrow Keys or WASD to move</p>
+                        <p>⚡ Dodge asteroids and collect power-ups!</p>
+                        <p>🛡️ Blue Shield = Protection</p>
+                        <p>⚡ Yellow Star = Speed Boost</p>
+                        <p>💚 Green Heart = Extra Life</p>
+                    </div>
+                    <button id="startBtn" class="game-btn pulse">START GAME</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <p>Controls: Arrow Keys or WASD to move | Press P to Pause</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
